@@ -7,21 +7,21 @@
   },
   {
     "full_name": "JetBrains/JetBrainsRuntime",
-    "stargazers_count": 2018,
+    "stargazers_count": 2023,
     "open_issues_count": 135,
     "forks_count": 275
   },
   {
     "full_name": "JetBrains/intellij-platform-plugin-template",
-    "stargazers_count": 3767,
-    "open_issues_count": 27,
-    "forks_count": 819
+    "stargazers_count": 3768,
+    "open_issues_count": 28,
+    "forks_count": 818
   },
   {
     "full_name": "openjdk/jdk",
-    "stargazers_count": 23568,
-    "open_issues_count": 416,
-    "forks_count": 6560
+    "stargazers_count": 23584,
+    "open_issues_count": 409,
+    "forks_count": 6558
   },
   {
     "full_name": "tanvimoharir/crdts-tlaplus",
@@ -31,9 +31,9 @@
   },
   {
     "full_name": "tlaplus/tlaplus",
-    "stargazers_count": 3283,
-    "open_issues_count": 242,
-    "forks_count": 282
+    "stargazers_count": 3307,
+    "open_issues_count": 248,
+    "forks_count": 285
   },
   {
     "full_name": "tanvimoharir/hashAlpha",
@@ -43,14 +43,14 @@
   },
   {
     "full_name": "multica-ai/andrej-karpathy-skills",
-    "stargazers_count": 235399,
+    "stargazers_count": 236007,
     "open_issues_count": 138,
-    "forks_count": 23350
+    "forks_count": 23407
   },
   {
     "full_name": "redhat-developer/lsp4ij",
     "stargazers_count": 362,
-    "open_issues_count": 113,
+    "open_issues_count": 91,
     "forks_count": 124
   },
   {
@@ -61,21 +61,21 @@
   },
   {
     "full_name": "mpi-sws-rse/jmc",
-    "stargazers_count": 78,
+    "stargazers_count": 79,
     "open_issues_count": 0,
     "forks_count": 6
   },
   {
     "full_name": "JetBrains/intellij-community",
-    "stargazers_count": 20754,
-    "open_issues_count": 173,
-    "forks_count": 6163
+    "stargazers_count": 20765,
+    "open_issues_count": 171,
+    "forks_count": 6165
   },
   {
     "full_name": "ligurio/practical-fm",
     "stargazers_count": 616,
     "open_issues_count": 4,
-    "forks_count": 47
+    "forks_count": 48
   },
   {
     "full_name": "AntidoteDB/antidote",
@@ -91,15 +91,15 @@
   },
   {
     "full_name": "ghc/ghc",
-    "stargazers_count": 3284,
+    "stargazers_count": 3285,
     "open_issues_count": 10,
     "forks_count": 739
   },
   {
     "full_name": "llvm/llvm-project",
-    "stargazers_count": 41585,
-    "open_issues_count": 43027,
-    "forks_count": 19773
+    "stargazers_count": 41627,
+    "open_issues_count": 43167,
+    "forks_count": 19839
   },
   {
     "full_name": "virtual-labs/exp-process-life-cycle-iiith",
@@ -109,8 +109,8 @@
   },
   {
     "full_name": "racket/racket",
-    "stargazers_count": 5236,
-    "open_issues_count": 604,
+    "stargazers_count": 5233,
+    "open_issues_count": 610,
     "forks_count": 706
   },
   {
@@ -127,9 +127,9 @@
   },
   {
     "full_name": "HypothesisWorks/hypothesis",
-    "stargazers_count": 9229,
-    "open_issues_count": 62,
-    "forks_count": 706
+    "stargazers_count": 9260,
+    "open_issues_count": 61,
+    "forks_count": 707
   },
   {
     "full_name": "camping/camping",
@@ -139,44 +139,44 @@
   },
   {
     "full_name": "pyenv/pyenv",
-    "stargazers_count": 45182,
-    "open_issues_count": 56,
-    "forks_count": 3275
+    "stargazers_count": 45185,
+    "open_issues_count": 50,
+    "forks_count": 3271
   },
   {
     "full_name": "pyinvoke/invoke",
     "stargazers_count": 4783,
-    "open_issues_count": 471,
+    "open_issues_count": 470,
     "forks_count": 421
   },
   {
     "full_name": "pypa/pip",
-    "stargazers_count": 10328,
-    "open_issues_count": 970,
-    "forks_count": 3455
+    "stargazers_count": 10330,
+    "open_issues_count": 982,
+    "forks_count": 3461
   },
   {
     "full_name": "pypa/virtualenv",
     "stargazers_count": 5069,
-    "open_issues_count": 2,
-    "forks_count": 1150
+    "open_issues_count": 3,
+    "forks_count": 1151
   },
   {
     "full_name": "carbon-language/carbon-lang",
-    "stargazers_count": 33971,
-    "open_issues_count": 271,
-    "forks_count": 1622
+    "stargazers_count": 33988,
+    "open_issues_count": 276,
+    "forks_count": 1620
   },
   {
     "full_name": "vasanthk/how-web-works",
-    "stargazers_count": 16775,
+    "stargazers_count": 16776,
     "open_issues_count": 7,
     "forks_count": 1741
   },
   {
     "full_name": "django/django",
-    "stargazers_count": 91832,
-    "open_issues_count": 537,
-    "forks_count": 35089
+    "stargazers_count": 91937,
+    "open_issues_count": 535,
+    "forks_count": 35068
   }
 ]
